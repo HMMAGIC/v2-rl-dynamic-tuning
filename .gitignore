@@ -1,0 +1,116 @@
+__pycache__/
+/agents/inactive/ppo/*.zip
+/agents/inactive/sac/*.zip
+
+# --- bsk_rl ignores ---
+# Byte-compiled / optimized / DLL files
+*.py[cod]
+*$py.class
+*.cfg
+!.isort.cfg
+*.pkl
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+bin/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# celery beat schedule file
+celerybeat-schedule
+
+# SageMath parsed files
+*.sage.py
+
+# dotenv
+.env
+
+# virtualenv
+.venv
+venv/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+bsk_rl/site
+
+# mypy
+.mypy_cache/
+\.idea/
+
+# saved models
+*.zip
+
+# results file
+bsk_rl/results/
+
+# .DS_Store
+.DS_Store
+
+# Sphinx documentation
+bsk_rl/docs/build/*
+bsk_rl/docs/source/api_reference/*
+bsk_rl/docs/source/examples/*

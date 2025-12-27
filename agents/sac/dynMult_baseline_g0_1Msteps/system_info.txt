@@ -1,0 +1,9 @@
+- OS: macOS-26.2-arm64-arm-64bit Darwin Kernel Version 25.2.0: Tue Nov 18 21:08:48 PST 2025; root:xnu-12377.61.12~1/RELEASE_ARM64_T8132
+- Python: 3.11.14
+- Stable-Baselines3: 2.6.0
+- PyTorch: 2.7.1
+- GPU Enabled: False
+- Numpy: 2.2.6
+- Cloudpickle: 3.1.1
+- Gymnasium: 1.1.1
+- OpenAI Gym: 0.26.2
